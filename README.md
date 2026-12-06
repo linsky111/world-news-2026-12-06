@@ -8,20 +8,21 @@ Sunday, 6 December 2026.
 
 ## What the picture shows
 
-A newspaper-style front page, "THE WORLD IN ONE DAY", with the date in a red
-banner and six stories cross-checked against several news roundups published
-that day (Horizon's daily world briefing, the New York Times Sunday front
-page, Saachi Baat's international roundup, Vietnam.vn's morning world news):
+"WORLD BRIEF" for Sunday, December 6, 2026: a 2x2 grid of four beats with
+very large bold headlines and a drawn icon per story, designed to stay
+readable shrunk to 300 pixels wide. The stories were cross-checked against
+several news roundups published that day (Horizon's daily world briefing,
+the New York Times Sunday front page, Saachi Baat's international roundup,
+Vietnam.vn's morning world news):
 
-1. Gunmen attack the Reko Diq mine in Pakistan: 8 killed, hostages taken
-2. Russian strikes kill 12 across Ukraine; Zaporizhzhia plant reconnected
-3. Five tankers ablaze near the Strait of Hormuz; a U.S. F-16 down, pilot rescued
-4. Israel says Hamas's military chief was killed in Gaza
-5. Fort Hood shooter Nidal Hasan executed by firing squad, a first since 1961
-6. Nvidia's Jensen Huang grilled in Congress over China; AI firms harden encryption
-
-Plus an "also today" ticker: Schumer's retirement, Australia's 40°C heat and
-bushfire alerts, and flooding in Ecuador.
+1. **Geopolitics & Energy** — Russian strikes kill 12 in Ukraine; tankers
+   ablaze in Hormuz and a U.S. F-16 down
+2. **Technology & Security** — Nvidia's CEO faces Congress on China;
+   OpenAI & Anthropic harden encryption
+3. **U.S. Justice** — the first U.S. military execution since 1961: the
+   Fort Hood gunman put to death in Texas
+4. **Climate & Disasters** — 40°C+ heatwave and bushfire alerts in
+   Australia; severe floods hit Ecuador
 
 ## How it runs
 
@@ -33,5 +34,8 @@ bushfire alerts, and flooding in Ecuador.
   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
   ```
 
-- `render.py` is the program that drew `entry.png` (Python + Pillow, fixed
-  fonts and layout, no randomness): `python3 render.py`.
+- `render.py` is the program that drew `entry.png` (Python + Pillow, no
+  randomness, no network): `python3 render.py`. Its fonts are the
+  open-source Liberation family, vendored under `fonts/` (SIL Open Font
+  License 1.1, see `fonts/LICENSE-Liberation.txt`), so the render does
+  not depend on any system font.
